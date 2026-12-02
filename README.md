@@ -6,6 +6,8 @@
 
 Final-year Bachelor of Information Technology student at Richfield Graduate Institute of Technology, completing my degree in December 2026.
 
+[Portfolio website](https://metdig58.github.io/portfolio/) · [Selected projects](#featured-projects)
+
 [![C#](https://img.shields.io/badge/C%23-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)](https://dotnet.microsoft.com/languages/csharp)
 [![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)](https://www.java.com/)
 [![Angular](https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white)](https://angular.dev/)
@@ -54,4 +56,4 @@ I have also worked on these websites:
 
 ---
 
-*Currently building my portfolio website.*
+Explore the [live portfolio website](https://metdig58.github.io/portfolio/).
